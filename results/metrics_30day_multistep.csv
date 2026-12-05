@@ -1,0 +1,6 @@
+,MAE,MSE,RMSE,MAPE,Bias
+Holt (trend) smoothing,1.265,2.507,1.583,2.434,0.787
+"Naive (last close, flat)",1.435,3.115,1.765,2.754,1.121
+Simple exp. smoothing,1.435,3.115,1.765,2.754,1.121
+"ARIMA(2,1,2)",1.464,3.216,1.793,2.809,1.173
+"Moving average (20, flat)",2.315,6.613,2.572,4.568,-2.18
